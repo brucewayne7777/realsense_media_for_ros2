@@ -1,0 +1,11 @@
+build/
+install/
+log/
+*.swp
+*.pyc
+__pycache__/
+.DS_Store
+.vscode/
+ros_tutorials/
+librealsense-2.56.5/ubuntu-noble/
+realsense-ros/
