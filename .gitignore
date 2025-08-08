@@ -7,5 +7,5 @@ __pycache__/
 .DS_Store
 .vscode/
 ros_tutorials/
-librealsense-2.56.5/
-realsense-ros/
+%librealsense-2.56.5/
+%realsense-ros/
